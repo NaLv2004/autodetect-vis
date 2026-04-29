@@ -1,0 +1,637 @@
+ module Delay000000003D (
+    i_data, o_data
+    , i_clk
+    , i_rst_n
+ );
+ // Input and output ports
+ input [9-1:0] i_data;
+ output [9-1:0] o_data;
+ input i_clk;
+ input i_rst_n;
+ reg [9-1:0] data_d [0:78-1];
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[0] <= 9'b0;
+     end
+     else begin
+         data_d[0] <= i_data;
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[1] <= 9'b0;
+     end
+     else begin
+         data_d[1] <= data_d[0];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[2] <= 9'b0;
+     end
+     else begin
+         data_d[2] <= data_d[1];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[3] <= 9'b0;
+     end
+     else begin
+         data_d[3] <= data_d[2];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[4] <= 9'b0;
+     end
+     else begin
+         data_d[4] <= data_d[3];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[5] <= 9'b0;
+     end
+     else begin
+         data_d[5] <= data_d[4];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[6] <= 9'b0;
+     end
+     else begin
+         data_d[6] <= data_d[5];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[7] <= 9'b0;
+     end
+     else begin
+         data_d[7] <= data_d[6];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[8] <= 9'b0;
+     end
+     else begin
+         data_d[8] <= data_d[7];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[9] <= 9'b0;
+     end
+     else begin
+         data_d[9] <= data_d[8];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[10] <= 9'b0;
+     end
+     else begin
+         data_d[10] <= data_d[9];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[11] <= 9'b0;
+     end
+     else begin
+         data_d[11] <= data_d[10];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[12] <= 9'b0;
+     end
+     else begin
+         data_d[12] <= data_d[11];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[13] <= 9'b0;
+     end
+     else begin
+         data_d[13] <= data_d[12];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[14] <= 9'b0;
+     end
+     else begin
+         data_d[14] <= data_d[13];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[15] <= 9'b0;
+     end
+     else begin
+         data_d[15] <= data_d[14];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[16] <= 9'b0;
+     end
+     else begin
+         data_d[16] <= data_d[15];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[17] <= 9'b0;
+     end
+     else begin
+         data_d[17] <= data_d[16];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[18] <= 9'b0;
+     end
+     else begin
+         data_d[18] <= data_d[17];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[19] <= 9'b0;
+     end
+     else begin
+         data_d[19] <= data_d[18];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[20] <= 9'b0;
+     end
+     else begin
+         data_d[20] <= data_d[19];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[21] <= 9'b0;
+     end
+     else begin
+         data_d[21] <= data_d[20];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[22] <= 9'b0;
+     end
+     else begin
+         data_d[22] <= data_d[21];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[23] <= 9'b0;
+     end
+     else begin
+         data_d[23] <= data_d[22];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[24] <= 9'b0;
+     end
+     else begin
+         data_d[24] <= data_d[23];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[25] <= 9'b0;
+     end
+     else begin
+         data_d[25] <= data_d[24];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[26] <= 9'b0;
+     end
+     else begin
+         data_d[26] <= data_d[25];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[27] <= 9'b0;
+     end
+     else begin
+         data_d[27] <= data_d[26];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[28] <= 9'b0;
+     end
+     else begin
+         data_d[28] <= data_d[27];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[29] <= 9'b0;
+     end
+     else begin
+         data_d[29] <= data_d[28];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[30] <= 9'b0;
+     end
+     else begin
+         data_d[30] <= data_d[29];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[31] <= 9'b0;
+     end
+     else begin
+         data_d[31] <= data_d[30];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[32] <= 9'b0;
+     end
+     else begin
+         data_d[32] <= data_d[31];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[33] <= 9'b0;
+     end
+     else begin
+         data_d[33] <= data_d[32];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[34] <= 9'b0;
+     end
+     else begin
+         data_d[34] <= data_d[33];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[35] <= 9'b0;
+     end
+     else begin
+         data_d[35] <= data_d[34];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[36] <= 9'b0;
+     end
+     else begin
+         data_d[36] <= data_d[35];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[37] <= 9'b0;
+     end
+     else begin
+         data_d[37] <= data_d[36];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[38] <= 9'b0;
+     end
+     else begin
+         data_d[38] <= data_d[37];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[39] <= 9'b0;
+     end
+     else begin
+         data_d[39] <= data_d[38];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[40] <= 9'b0;
+     end
+     else begin
+         data_d[40] <= data_d[39];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[41] <= 9'b0;
+     end
+     else begin
+         data_d[41] <= data_d[40];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[42] <= 9'b0;
+     end
+     else begin
+         data_d[42] <= data_d[41];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[43] <= 9'b0;
+     end
+     else begin
+         data_d[43] <= data_d[42];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[44] <= 9'b0;
+     end
+     else begin
+         data_d[44] <= data_d[43];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[45] <= 9'b0;
+     end
+     else begin
+         data_d[45] <= data_d[44];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[46] <= 9'b0;
+     end
+     else begin
+         data_d[46] <= data_d[45];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[47] <= 9'b0;
+     end
+     else begin
+         data_d[47] <= data_d[46];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[48] <= 9'b0;
+     end
+     else begin
+         data_d[48] <= data_d[47];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[49] <= 9'b0;
+     end
+     else begin
+         data_d[49] <= data_d[48];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[50] <= 9'b0;
+     end
+     else begin
+         data_d[50] <= data_d[49];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[51] <= 9'b0;
+     end
+     else begin
+         data_d[51] <= data_d[50];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[52] <= 9'b0;
+     end
+     else begin
+         data_d[52] <= data_d[51];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[53] <= 9'b0;
+     end
+     else begin
+         data_d[53] <= data_d[52];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[54] <= 9'b0;
+     end
+     else begin
+         data_d[54] <= data_d[53];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[55] <= 9'b0;
+     end
+     else begin
+         data_d[55] <= data_d[54];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[56] <= 9'b0;
+     end
+     else begin
+         data_d[56] <= data_d[55];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[57] <= 9'b0;
+     end
+     else begin
+         data_d[57] <= data_d[56];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[58] <= 9'b0;
+     end
+     else begin
+         data_d[58] <= data_d[57];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[59] <= 9'b0;
+     end
+     else begin
+         data_d[59] <= data_d[58];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[60] <= 9'b0;
+     end
+     else begin
+         data_d[60] <= data_d[59];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[61] <= 9'b0;
+     end
+     else begin
+         data_d[61] <= data_d[60];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[62] <= 9'b0;
+     end
+     else begin
+         data_d[62] <= data_d[61];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[63] <= 9'b0;
+     end
+     else begin
+         data_d[63] <= data_d[62];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[64] <= 9'b0;
+     end
+     else begin
+         data_d[64] <= data_d[63];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[65] <= 9'b0;
+     end
+     else begin
+         data_d[65] <= data_d[64];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[66] <= 9'b0;
+     end
+     else begin
+         data_d[66] <= data_d[65];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[67] <= 9'b0;
+     end
+     else begin
+         data_d[67] <= data_d[66];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[68] <= 9'b0;
+     end
+     else begin
+         data_d[68] <= data_d[67];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[69] <= 9'b0;
+     end
+     else begin
+         data_d[69] <= data_d[68];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[70] <= 9'b0;
+     end
+     else begin
+         data_d[70] <= data_d[69];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[71] <= 9'b0;
+     end
+     else begin
+         data_d[71] <= data_d[70];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[72] <= 9'b0;
+     end
+     else begin
+         data_d[72] <= data_d[71];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[73] <= 9'b0;
+     end
+     else begin
+         data_d[73] <= data_d[72];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[74] <= 9'b0;
+     end
+     else begin
+         data_d[74] <= data_d[73];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[75] <= 9'b0;
+     end
+     else begin
+         data_d[75] <= data_d[74];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[76] <= 9'b0;
+     end
+     else begin
+         data_d[76] <= data_d[75];
+     end
+ end
+ always @(posedge i_clk, negedge i_rst_n) begin
+     if (~i_rst_n) begin
+         data_d[77] <= 9'b0;
+     end
+     else begin
+         data_d[77] <= data_d[76];
+     end
+ end
+ assign o_data = data_d[78-1];
+ endmodule

@@ -1,0 +1,28 @@
+
+
+[Iteration 1]
+  Update Step:
+    Δx_phi = - 14.763·A·H_T·r + 7.444·H_T·r + 1.336·H_T·r - 0.009·D_inv·H_T·r
+    Δx_psi = 0 (No Momentum at k=0)
+  => x_{k+1} = x_{k} + [ - 14.763·A·H_T·r + 7.444·H_T·r + 1.336·H_T·r - 0.009·D_inv·H_T·r ]
+
+[Iteration 2]
+  Update Step:
+    Δx_phi = 0.467·H_T·r + 0.111·D_inv·H_T·r - 0.017·H_T·r
+    Δx_psi = 16.498·A·A·m - 6.999·A·m - 2.949·A·m + 1.251·I·m - 0.035·D_inv·A·m - 0.022·A·D_inv·m + 0.015·D_inv·m + 0.004·D_inv·m
+  => x_{k+1} = x_{k} + [ 0.467·H_T·r + 0.111·D_inv·H_T·r - 0.017·H_T·r + 16.498·A·A·m - 6.999·A·m - 2.949·A·m + 1.251·I·m - 0.035·D_inv·A·m - 0.022·A·D_inv·m + 0.015·D_inv·m + 0.004·D_inv·m ]
+
+[Iteration 3]
+  Update Step:
+    Δx_phi = 1.339·D_inv·H_T·r + 0.536·H_T·r - 0.384·H_T·r
+    Δx_psi = - 0.262·I·m + 0.113·D_inv·m + 0.017·D_inv·m - 0.007·D_inv·D_inv·m - 0.003·H_T·H·m
+  => x_{k+1} = x_{k} + [ 1.339·D_inv·H_T·r + 0.536·H_T·r - 0.384·H_T·r + - 0.262·I·m + 0.113·D_inv·m + 0.017·D_inv·m - 0.007·D_inv·D_inv·m - 0.003·H_T·H·m ]
+
+[Iteration 4]
+  Update Step:
+    Δx_phi = 0.873·D_inv·H_T·r - 0.121·H_T·r + 0.062·H_T·r - 0.002·A·H_T·r
+    Δx_psi = 0.141·I·m + 0.133·D_inv·m - 0.013·D_inv·m - 0.012·D_inv·D_inv·m
+  => x_{k+1} = x_{k} + [ 0.873·D_inv·H_T·r - 0.121·H_T·r + 0.062·H_T·r - 0.002·A·H_T·r + 0.141·I·m + 0.133·D_inv·m - 0.013·D_inv·m - 0.012·D_inv·D_inv·m ]
+
+==========================================================================================
+
